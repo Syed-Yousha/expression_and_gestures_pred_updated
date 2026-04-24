@@ -2,6 +2,14 @@
 
 **Course project — Machine Learning for Robotics**
 
+
+
+
+https://github.com/user-attachments/assets/11f770ca-bb92-4087-9299-dc61bf98c192
+
+
+
+
 A comparative analysis of classical ML algorithms applied to facial-emotion and hand-gesture recognition, framed as the perception module of a human–robot interaction system. A Q-Learning agent uses the detected emotion to drive a robot in a grid-world simulation.
 
 ## Team
