@@ -21,6 +21,7 @@ A comparative analysis of classical ML algorithms applied to facial-emotion and 
 | Yasir Memon | 22K-5090 |
 | Yousha Mehdi | 22K-6007 |
 | Taha Farooque | 22K-5020 |
+| Ismail Memon | 22K-5005 |
 
 ## What it does
 
